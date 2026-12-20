@@ -1,0 +1,16 @@
+{
+  "name": "assignment1-sadyrov",
+  "version": "1.0.0",
+  "description": "Assignment 1: a JSON API for movies in pure Node.js, no frameworks, data stored in a JSON file",
+  "private": true,
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {}
+}
