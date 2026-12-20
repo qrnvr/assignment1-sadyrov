@@ -1,0 +1,65 @@
+[
+  {
+    "id": "90b70cb5-98d7-420e-b624-85071205272e",
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "a32b2fcd-5fc2-4e0c-a484-18cd0275d9f6",
+    "title": "Pulp Fiction",
+    "genre": "Crime",
+    "year": 1994,
+    "rating": 8.8,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "697afe25-5030-4905-8c37-38c05d3b3d64",
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "29331dee-833e-48b9-aff6-5870a497662d",
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "a1173c1b-9841-4660-8859-46d9d179ecf6",
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "de93a010-94b8-4825-8b30-5985b4006009",
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 8.6,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  },
+  {
+    "id": "a46daef5-9f70-4582-a5a3-ebf39e43d923",
+    "title": "Parasite",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 8.5,
+    "createdAt": "2026-12-20T17:44:28.612Z",
+    "updatedAt": "2026-12-20T17:44:28.612Z"
+  }
+]
